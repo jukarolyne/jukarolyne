@@ -2,13 +2,16 @@
 
 # Olá, eu sou Júlia Karolyne 👋
 
-**Estudante de Sistemas de Informação**
+**Estudante de Sistemas de Informação · UFRPE**
 
+Em busca da primeira oportunidade de estágio em desenvolvimento 🚀
+
+[![Portfólio](https://img.shields.io/badge/Portfólio-24113F?style=flat-square&logo=githubpages&logoColor=white)](https://jukarolyne.github.io/meu-portifolio/#inicio)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://reactnative.dev/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](#)
-[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
 
 </div>
 
@@ -16,28 +19,43 @@
 
 ### Sobre mim
 
-Sou estudante de Sistemas de Informação com interesse em **Machine Learning, Redes Neurais Convolucionais e otimização de modelos**. Fui **monitora da cadeira de Elementos de Sistemas Computacionais**, o que reforçou minha base em arquitetura de computadores e lógica de baixo nível.
+Sou estudante de **Sistemas de Informação na UFRPE** e **técnica em Desenvolvimento de Sistemas**. Quero transformar problemas reais em soluções digitais úteis, criando interfaces claras e eficientes. Desenvolvo projetos **web e mobile** e tenho interesse em **dados, Machine Learning e computação em nuvem**.
+
+Atuei como **monitora voluntária** de *Elementos de Sistemas Computacionais* (UFRPE), o que reforçou minha base em lógica, arquitetura de computadores e comunicação.
+
+📍 Busco meu primeiro estágio para criar interfaces, aprender com uma equipe e evoluir tecnicamente.
+
+🌐 **Portfólio completo:** [jukarolyne.github.io/meu-portifolio](https://jukarolyne.github.io/meu-portifolio/#inicio)
 
 ---
 
 ### Projetos em Destaque
 
 #### 🏨 [Hostify](https://github.com/dsnato/dsi-ufrpe)
-Aplicativo de **reservas hoteleiras** com modelo de Machine Learning integrado para **previsão de cancelamentos**.
+Aplicativo de **gestão hoteleira** com Machine Learning para **previsão de cancelamento de reservas**, apoiando decisões estratégicas.
 
-- Modelagem preditiva com Python + Scikit-learn
-- Interface desenvolvida com React e Typescript
+- Modelagem preditiva com Python
+- App desenvolvido com React Native e TypeScript
 - Pipeline de dados com Pandas e SQL
-- Problema real com impacto direto em gestão de receita
 
-#### 🧑‍🏫 [Otimização de Fila de Merenda Escolar](https://github.com/jukarolyne/otimizacao-fila-merenda)
-Programa para otimizar a fila de merenda escolar, com o objetivo de tornar justa a organização dos estudantes.
+#### 🍽️ [Fila da Merenda](https://github.com/jukarolyne/otimizacao-fila-merenda)
+Sistema que distribui as posições das turmas na fila da merenda de forma justa, usando o **Algoritmo Húngaro** e o histórico de equidade.
 
-- Otimização utilizando Algoritmo Húngaro
-- Criação de escalas semanais de merenda
-- Planilha com registro de posições já ocupadas por cada turma
-- Definição de prioridade de turmas
 - Resolução de Problema de Atribuição
+- Escalas semanais e prioridade de turmas
+- Registro das posições já ocupadas por cada turma
+
+#### 📱 [MóFome](https://github.com/jukarolyne/M-Fome)
+App mobile para monitorar a fila da merenda escolar, com dados de acompanhamento em gráficos e tabelas. *(Python · Kivy)*
+
+#### 🧠 [CacheMap Web Simulator](https://github.com/jukarolyne/Cache-Memory-Simulator-Nand2Tetris)
+Ferramenta educacional em que contribuí com a tradução de código Assembly para endereços de memória cache. *(Assembly · Cache · Web)*
+
+#### 🌑 [Caçadores de Crateras](https://github.com/Barrossm/Cacadores-de-crateras)
+Contribuição em equipe para detectar e caracterizar crateras em imagens lunares, calculando raio, área, perímetro e circularidade. *(Python · OpenCV)*
+
+#### 📚 [Entre Mundos](https://github.com/jukarolyne/Entre-Mundos)
+Site literário responsivo com busca, filtros por gênero e leitura em modal. *(HTML · CSS · JavaScript)*
 
 ---
 
@@ -45,11 +63,12 @@ Programa para otimizar a fila de merenda escolar, com o objetivo de tornar justa
 
 | Área | Ferramentas |
 |---|---|
-| **Linguagens** | Python, SQL |
-| **ML / Deep Learning** | PyTorch, Scikit-learn |
+| **Linguagens** | Python, TypeScript, JavaScript, SQL |
+| **Web e Mobile** | HTML/CSS, React Native, Kivy |
+| **ML / Deep Learning** | PyTorch, Scikit-learn, OpenCV |
 | **Dados** | Pandas, NumPy |
-| **Frontend** | React, Typescript |
-| **Ambiente** | Jupyter, Git |
+| **Nuvem** | AWS |
+| **Ambiente** | Jupyter, Git, GitHub |
 
 ---
 
@@ -67,6 +86,6 @@ Programa para otimizar a fila de merenda escolar, com o objetivo de tornar justa
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/j%C3%BAlia-karolyne-8a4b37379/) · [Gmail](karolynejulia2024@gmail.com)
+[Portfólio](https://jukarolyne.github.io/meu-portifolio/#inicio) · [LinkedIn](https://www.linkedin.com/in/j%C3%BAlia-karolyne-8a4b37379/) · [E-mail](mailto:karolynejulia2024@gmail.com)
 
 </div>
